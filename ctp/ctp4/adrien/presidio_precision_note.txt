@@ -1,0 +1,3 @@
+DATE_TIME precision was 4/20 (20%). The four correct detections were birth dates in agent notes.
+PERSON precision was 18/20 (90%). The two false positives were a city and a street name.
+Enabling DATE_TIME only for agent notes removed 539 detections from messages and kept 62 date detections in notes.

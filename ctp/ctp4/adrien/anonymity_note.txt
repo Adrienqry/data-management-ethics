@@ -1,0 +1,3 @@
+Keep only country, birth decade, and loyalty tier, with at least five records per combination.
+Suppressing 160 of 1,185 rows (13.5%) leaves 1,025 rows for analysis at that level of detail.
+Before sharing, assess whether linking the export with reasonably available external data could still identify individuals.
