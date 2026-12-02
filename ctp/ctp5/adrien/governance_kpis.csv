@@ -1,0 +1,8 @@
+kpi,definition_plain_words,formula_from_snapshots,target,owner_who_acts_when_red,value_W43,value_W48,status_RAG,action_if_red,action_due_date
+Ownership coverage,Percentage of models with a named owner.,models_with_owner / models_total,95%,Chief Data Officer,28.57%,100.00%,GREEN,,
+Documentation coverage,Percentage of model columns with a description.,columns_documented / columns_total,95%,Data Steward,12.90%,87.10%,AMBER,,
+PII protection,Percentage of PII columns masked for analyst access.,pii_columns_masked_for_analysts / pii_columns_total,100%,Data Protection Officer,0.00%,100.00%,GREEN,,
+Quality test pass rate,Percentage of recorded data quality tests that pass.,quality_tests_passing / quality_tests_total,95%,Data Quality Lead,75.00%,86.36%,AMBER,,
+Timeliness,Percentage of Gold loads completed by their SLA.,gold_loads_on_time / gold_loads_total,100%,Data Platform Lead,60.00%,80.00%,RED,"Investigate the late Gold load, fix its scheduling bottleneck and confirm five consecutive on-time runs.",2026-12-09
+Access review,Percentage of open access grants reviewed in the last 90 days.,access_grants_reviewed_last_90d / open_access_grants,100%,Security Lead,14.29%,75.00%,RED,Review the two outstanding grants with their data owners and revoke any grant without renewed justification.,2026-12-11
+DSAR on time,Percentage of received DSARs recorded as closed within 30 days.,dsar_closed_within_30d / dsar_received,100%,Data Protection Officer,0.00%,100.00%,GREEN,,

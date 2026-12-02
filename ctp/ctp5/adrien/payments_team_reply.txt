@@ -1,0 +1,5 @@
+On 7 December 2026, release v1.1.0 with optional integer amount_cents and keep publishing amount in euros.
+During the transition, use exact decimal arithmetic and have CI verify that each populated amount_cents equals amount multiplied by 100.
+By 18 December 2026, update stg_payments to convert amount_cents to euros, with amount as a fallback, and reconcile the Finance and Sales reports.
+Mark amount deprecated on 7 December 2026 and keep v1 available through 15 January 2027 so existing consumers can validate the switch.
+Target 18 January 2027 for a separate v2.0.0 contract with amount_cents. Retire v1 after Payments and the affected consumers sign off and complete the migration.
